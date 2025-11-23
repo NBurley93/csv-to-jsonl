@@ -1,0 +1,4 @@
+{"name":"Alice","age":"30","config":{"lang":"en","theme":"dark"},"tags":["admin","user"],"nested":{"meta":{"count":42,"created":"2024-01-01"}},"plain_text":"Just plain text"}
+{"name":"Bob","age":"25","config":"invalid{json","tags":[1,2,3],"nested":"plain text","plain_text":"null"}
+{"name":"Charlie","age":"35","config":"null","tags":[],"nested":{},"plain_text":"Normal string"}
+{"name":"Diana","age":"28","config":{"level":5,"role":"manager"},"tags":["developer","tester","lead"],"nested":{"nested":{"deep":{"value":true}}},"plain_text":"Another string"}

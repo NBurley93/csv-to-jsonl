@@ -1,0 +1,5 @@
+name,age,config,tags,nested,plain_text
+Alice,30,"{""theme"":""dark"",""lang"":""en""}","[""admin"",""user""]","{""meta"":{""created"":""2024-01-01"",""count"":42}}","Just plain text"
+Bob,25,"invalid{json","[1,2,3]","plain text",null
+Charlie,35,"null","[]","{}","Normal string"
+Diana,28,"{""role"":""manager"",""level"":5}","[""developer"",""tester"",""lead""]","{""nested"":{""deep"":{""value"":true}}}","Another string"

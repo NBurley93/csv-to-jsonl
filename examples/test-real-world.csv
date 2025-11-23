@@ -1,0 +1,4 @@
+id,user_name,email,age,preferences,roles,metadata,is_active
+1,alice_smith,alice@example.com,30,"{""theme"":""dark"",""notifications"":true,""language"":""en""}","[""admin"",""developer""]","{""last_login"":""2024-11-23"",""login_count"":142}",true
+2,bob_jones,bob@example.com,25,"{""theme"":""light"",""notifications"":false}","[""user""]","{""last_login"":""2024-11-20"",""login_count"":23}",true
+3,charlie_wilson,charlie@example.com,35,"{""theme"":""dark"",""language"":""fr""}","[""developer"",""reviewer"",""lead""]","{""last_login"":null,""login_count"":0}",false

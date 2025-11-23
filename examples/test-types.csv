@@ -1,0 +1,5 @@
+name,age,score,active,notes
+Alice,30,95.5,true,Great performance
+Bob,25,87,false,
+Charlie,35,92.3,TRUE,null
+Diana,null,88.9,False,Excellent work

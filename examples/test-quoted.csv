@@ -1,0 +1,5 @@
+name,age,description,metadata
+Alice,30,"Senior Developer, Team Lead","{'role':'manager','dept':'engineering'}"
+Bob,25,"Junior Developer, Full Stack","{'role':'developer','dept':'engineering'}"
+Charlie,35,"Product Manager, Design, UX","{'skills':['design','ux','pm']}"
+Diana,28,"Data Scientist, ML, AI","null"

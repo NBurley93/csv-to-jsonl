@@ -1,0 +1,4 @@
+{"age":"30","description":"Senior Developer, Team Lead","metadata":"{'role':'manager','dept':'engineering'}","name":"Alice"}
+{"age":"25","description":"Junior Developer, Full Stack","metadata":"{'role':'developer','dept':'engineering'}","name":"Bob"}
+{"age":"35","description":"Product Manager, Design, UX","metadata":"{'skills':['design','ux','pm']}","name":"Charlie"}
+{"age":"28","description":"Data Scientist, ML, AI","metadata":"null","name":"Diana"}
