@@ -67,7 +67,7 @@ When adding a new feature:
 ## Documentation
 
 - Update `README.md` for user-facing changes
-- Update `agent_spec.md` for technical specifications
+- Update `agent_spec.md` for technical specifications so copilot knows what it's doing.
 - Add examples for new features
 - Keep documentation clear and concise
 
@@ -77,7 +77,7 @@ When adding a new feature:
 - Write clear commit messages
 - Include tests for new functionality
 - Update documentation as needed
-- Ensure CI passes
+- Maintain coding style
 
 ## Reporting Bugs
 
@@ -99,13 +99,12 @@ Feature requests are welcome! Please:
 - Explain the use case
 - Describe the expected behavior
 - Consider implementation complexity
+- Consider if feature is in-scope for this utility
 
 ## Code of Conduct
 
-- Be respectful and inclusive
-- Focus on constructive feedback
-- Help others learn and grow
-- Maintain a positive environment
+- Be respectful, and focus on building a better tool.
+- Leave your ego at the door.
 
 ## Questions?
 

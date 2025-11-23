@@ -1,4 +1,4 @@
-# CSV to JSONL Converter - Specification
+# CSV to JSONL Converter - Specification for Copilot Agent
 
 ## Project Overview
 
